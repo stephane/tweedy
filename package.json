@@ -18,7 +18,7 @@
     "gulp-uglify": "^0.3.0",
     "http-server": "^0.6.1",
     "main-bower-files": "2.0.0",
-    "tmp": "0.0.23"
+    "tmp": "0.2.4"
   },
   "scripts": {
     "postinstall": "bower install"
